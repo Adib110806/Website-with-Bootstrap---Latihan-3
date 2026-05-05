@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan 8 bootstrap - Adib</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+<body>
+    <!-- Navigasi web start -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Muhammad Naufal Adib</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mr-auto">
+                <li class="nav-item active">
+                    <a class="nav-link" href="index.html">Home<span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#About">About</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-toggle="dropdown" aria-expanded="false">
+                    Product
+                    </a>
+                    <div class="dropdown-menu">
+                    <a class="dropdown-item" href="#NewProduct">New Product</a>
+                    <div class="dropdown-divider"></div>
+                    <a class="dropdown-item" href="#BestProduct">Best Product</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#Contact">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#Pesan">Pesan</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#Video">Video</a>
+                </li>
+                </ul>
+                <form class="form-inline my-2 my-lg-0">
+                <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+                <button class="btn btn-outline-primary my-2 my-sm-0" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!-- Navigasi web end -->
+
+    <!-- Carousel slide web start -->
+    <section id="Slide" class="Slide">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col p-0">
+                    <div id="carouselExampleCaptions" class="carousel slide" data-ride="carousel">
+                        <ol class="carousel-indicators">
+                            <li data-target="#carouselExampleCaptions" data-slide-to="0" class="active"></li>
+                            <li data-target="#carouselExampleCaptions" data-slide-to="1"></li>
+                            <li data-target="#carouselExampleCaptions" data-slide-to="2"></li>
+                        </ol>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                            <img src="assets/laptop carousel 3.jpg" class="d-block w-100" alt="..." height="705px">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>First slide label</h5>
+                                <p>Some representative placeholder content for the first slide.</p>
+                            </div>
+                            </div>
+                            <div class="carousel-item">
+                            <img src="assets/laptop carousel 2.jpg" class="d-block w-100" alt="..." height="705px">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Second slide label</h5>
+                                <p>Some representative placeholder content for the second slide.</p>
+                            </div>
+                            </div>
+                            <div class="carousel-item">
+                            <img src="assets/laptop carousel 1.jpg" class="d-block w-100" alt="..." height="705px">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Third slide label</h5>
+                                <p>Some representative placeholder content for the third slide.</p>
+                            </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-target="#carouselExampleCaptions" data-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="sr-only">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-target="#carouselExampleCaptions" data-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="sr-only">Next</span>
+                        </button>
+                    </div>                   
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Carousel slide web end-->
+
+    <!-- Jumbotron web start -->
+    <div class="jumbotron jumbotron-fluid">
+        <div class="container text-center">
+            <img src="assets/25.240.0011.jpg" alt="foto saya" width="200px" class="rounded-circle">
+            <h1 class="display-4">Muhamamd Naufal Adib</h1>
+            <p class="lead">Welcome To My Website and Enjoy!</p>
+        </div>
+    </div>
+    <!-- Jumbotron web end -->
+
+    <!-- Content 1 start-->
+    <section id="About" class="About">
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <br/>
+                    <br/>
+                    <br/>
+                    <h1>About Me</h1>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <div class="card mx-auto" style="width: 300px;">
+                        <img src="assets/25.240.0011.jpg" class="card-img-top" alt="..." height="350px">
+                        <div class="card-body">
+                            <h5 class="card-title text-center">My Profile</h5>
+                            <table class="card-text">
+                                <tr>
+                                    <td>Nama</td>
+                                    <td>:</td>
+                                    <td>Muhammad Naufal Adib</td>
+                                </tr>
+                                <tr>
+                                    <td>Kelas</td>
+                                    <td>:</td>
+                                    <td>2P42</td>
+                                </tr>
+                                <tr>
+                                    <td>Nim</td>
+                                    <td>:</td>
+                                    <td>25.240.0011</td>
+                                </tr>
+                                <tr>
+                                    <td>Jurusan</td>
+                                    <td>:</td>
+                                    <td>Teknik Informatika</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Content 1 end-->
+
+    <!-- Content 2 start -->
+    <section id="NewProduct" class="NewProduct">
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <br/>
+                    <br/>
+                    <br/>
+                    <h1>New Product</h1>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col p-2">
+                    <div class="card p-3 mx-auto" style="width: 210px;">
+                        <img src="assets/Laptop-HP-Gaming-Terbaru-Victus-16-Inch.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Laptop T1</h5>
+                            <p class="card-text">
+                                Prosesor: Intel Core i5-13xxxH / AMD Ryzen 5 7xxx series <br/>
+                                RAM: 16GB DDR5 / LPDDR5 <br/>
+                                Penyimpanan: 512GB / 1TB SSD NVMe PCIe <br/>
+                                Layar: 14" / 15.6" FHD (1920x1080) <br/>
+                            </p>
+                            <a href="#" class="btn btn-primary d-block">Beli Sekarang!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col p-2">
+                    <div class="card p-3 mx-auto" style="width: 210px;">
+                        <img src="assets/Laptop-HP-Terbaru-Spectre-x360-13.5-inci.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Laptop T2</h5>
+                            <p class="card-text">
+                                Prosesor: Intel Core i5-13xxxH / AMD Ryzen 5 7xxx series <br/>
+                                RAM: 16GB DDR5 / LPDDR5 <br/>
+                                Penyimpanan: 512GB / 1TB SSD NVMe PCIe <br/>
+                                Layar: 14" / 15.6" FHD (1920x1080) <br/>
+                            </p>
+                            <a href="#" class="btn btn-primary d-block">Beli Sekarang!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col p-2">
+                    <div class="card p-3 mx-auto" style="width: 210px;">
+                        <img src="assets/Laptop-Gaming-HP-Terbaru-Omen-16-Inch.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Laptop T3</h5>
+                            <p class="card-text">
+                                Prosesor: Intel Core i5-13xxxH / AMD Ryzen 5 7xxx series <br/>
+                                RAM: 16GB DDR5 / LPDDR5 <br/>
+                                Penyimpanan: 512GB / 1TB SSD NVMe PCIe <br/>
+                                Layar: 14" / 15.6" FHD (1920x1080) <br/>
+                            </p>
+                            <a href="#" class="btn btn-primary d-block">Beli Sekarang!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col p-2">
+                    <div class="card p-3 mx-auto" style="width: 210px;">
+                        <img src="assets/Laptop-HP-ENVY-x360-13.3-inci-Harga-Terbaru.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Laptop T4</h5>
+                            <p class="card-text">
+                                Prosesor: Intel Core i5-13xxxH / AMD Ryzen 5 7xxx series <br/>
+                                RAM: 16GB DDR5 / LPDDR5 <br/>
+                                Penyimpanan: 512GB / 1TB SSD NVMe PCIe <br/>
+                                Layar: 14" / 15.6" FHD (1920x1080) <br/>
+                            </p>
+                            <a href="#" class="btn btn-primary d-block">Beli Sekarang!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col p-2">
+                    <div class="card p-3 mx-auto" style="width: 210px;">
+                        <img src="assets/Laptop-HP-Pavilion-x360-2in1-14-Inch.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Laptop T5</h5>
+                            <p class="card-text">
+                                Prosesor: Intel Core i5-13xxxH / AMD Ryzen 5 7xxx series <br/>
+                                RAM: 16GB DDR5 / LPDDR5 <br/>
+                                Penyimpanan: 512GB / 1TB SSD NVMe PCIe <br/>
+                                Layar: 14" / 15.6" FHD (1920x1080) <br/>
+                            </p>
+                            <a href="#" class="btn btn-primary d-block">Beli Sekarang!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col p-2">
+                    <div class="card p-3 mx-auto" style="width: 210px;">
+                        <img src="assets/Laptop-HP-245-G10-Harga-Terbaru.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Laptop T6</h5>
+                            <p class="card-text">
+                                Prosesor: Intel Core i5-13xxxH / AMD Ryzen 5 7xxx series <br/>
+                                RAM: 16GB DDR5 / LPDDR5 <br/>
+                                Penyimpanan: 512GB / 1TB SSD NVMe PCIe <br/>
+                                Layar: 14" / 15.6" FHD (1920x1080) <br/>
+                            </p>
+                            <a href="#" class="btn btn-primary d-block">Beli Sekarang!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col p-2">
+                    <div class="card p-3 mx-auto" style="width: 210px;">
+                        <img src="assets/Laptop-HP-Pavilion-Plus-14-Inci-Terbaru.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Laptop T7</h5>
+                            <p class="card-text">
+                                Prosesor: Intel Core i5-13xxxH / AMD Ryzen 5 7xxx series <br/>
+                                RAM: 16GB DDR5 / LPDDR5 <br/>
+                                Penyimpanan: 512GB / 1TB SSD NVMe PCIe <br/>
+                                Layar: 14" / 15.6" FHD (1920x1080) <br/>
+                            </p>
+                            <a href="#" class="btn btn-primary d-block">Beli Sekarang!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col p-2">
+                    <div class="card p-3 mx-auto" style="width: 210px;">
+                        <img src="assets/Harga-Laptop-HP-Terbaru-Seri-14.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Laptop T8</h5>
+                            <p class="card-text">
+                                Prosesor: Intel Core i5-13xxxH / AMD Ryzen 5 7xxx series <br/>
+                                RAM: 16GB DDR5 / LPDDR5 <br/>
+                                Penyimpanan: 512GB / 1TB SSD NVMe PCIe <br/>
+                                Layar: 14" / 15.6" FHD (1920x1080) <br/>
+                            </p>
+                            <a href="#" class="btn btn-primary d-block">Beli Sekarang!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col p-2">
+                    <div class="card p-3 mx-auto" style="width: 210px;">
+                        <img src="assets/K5.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Laptop T9</h5>
+                            <p class="card-text">
+                                Prosesor: Intel Core i5-13xxxH / AMD Ryzen 5 7xxx series <br/>
+                                RAM: 16GB DDR5 / LPDDR5 <br/>
+                                Penyimpanan: 512GB / 1TB SSD NVMe PCIe <br/>
+                                Layar: 14" / 15.6" FHD (1920x1080) <br/>
+                            </p>
+                            <a href="#" class="btn btn-primary d-block">Beli Sekarang!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col p-2">
+                    <div class="card p-3 mx-auto" style="width: 210px;">
+                        <img src="assets/K6.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Laptop T10</h5>
+                            <p class="card-text">
+                                Prosesor: Intel Core i5-13xxxH / AMD Ryzen 5 7xxx series <br/>
+                                RAM: 16GB DDR5 / LPDDR5 <br/>
+                                Penyimpanan: 512GB / 1TB SSD NVMe PCIe <br/>
+                                Layar: 14" / 15.6" FHD (1920x1080) <br/>
+                            </p>
+                            <a href="#" class="btn btn-primary d-block">Beli Sekarang!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Content 2 end -->
+
+    <!-- Content 3 start -->
+    <section id="BestProduct" class="BestProduct">
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <br/>
+                    <br/>
+                    <br/>
+                    <h1>Best Product</h1>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col p-2">
+                    <div class="card p-4 mx-auto" style="width: 300px;">
+                        <img src="assets/asus_tuf_-gaming_a16_jaeger-grey_02_l_1.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Laptop Asus Gaming A16</h5>
+                            <p class="card-text">
+                                Prosesor: Intel Core i5-13xxxH / AMD Ryzen 5 7xxx series <br/>
+                                RAM: 16GB DDR5 / LPDDR5 <br/>
+                                Penyimpanan: 512GB / 1TB SSD NVMe PCIe <br/>
+                                Layar: 14" / 15.6" FHD (1920x1080) <br/>                                
+                            </p>
+                            <a href="#" class="btn btn-primary d-block">Beli Sekarang!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col p-2">
+                    <div class="card p-4 mx-auto" style="width: 300px;">
+                        <img src="assets/asus_tuf_gaming_f16_02_l_9.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Laptop Asus Gaming F16</h5>
+                            <p class="card-text">
+                                Prosesor: Intel Core i5-13xxxH / AMD Ryzen 5 7xxx series <br/>
+                                RAM: 16GB DDR5 / LPDDR5 <br/>
+                                Penyimpanan: 512GB / 1TB SSD NVMe PCIe <br/>
+                                Layar: 14" / 15.6" FHD (1920x1080) <br/>                                
+                            </p>
+                            <a href="#" class="btn btn-primary d-block">Beli Sekarang!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col p-2">
+                    <div class="card p-4 mx-auto" style="width: 300px;">
+                        <img src="assets/asus_v3607_product_photo_1k_matte_black_03_kb_light-on_2400x2400_6.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Laptop Asus V3607</h5>
+                            <p class="card-text">
+                                Prosesor: Intel Core i5-13xxxH / AMD Ryzen 5 7xxx series <br/>
+                                RAM: 16GB DDR5 / LPDDR5 <br/>
+                                Penyimpanan: 512GB / 1TB SSD NVMe PCIe <br/>
+                                Layar: 14" / 15.6" FHD (1920x1080) <br/>                                
+                            </p>
+                            <a href="#" class="btn btn-primary d-block">Beli Sekarang!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Content 3 end -->
+
+    <!-- Content 4 start -->
+    <section id="Contact" class="Contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <br/>
+                    <br/>
+                    <br/>
+                    <h1 class="text-center">Contact</h1>
+                    <div class="card bg-primary">
+                        <div class="card-body">
+                            <h4 class="card-title text-center text-white">Location</h4>
+                            <iframe width="100%" height="250px"  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d990.236575269613!2d109.67120166953973!3d-6.897026468168552!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7024258c25b6a7%3A0xc790602896ad18a5!2sGg.%204%2034%2C%20Sapuro%20Kebulen%2C%20Kec.%20Pekalongan%20Bar.%2C%20Kota%20Pekalongan%2C%20Jawa%20Tengah%2051112!5e0!3m2!1sid!2sid!4v1777938596923!5m2!1sid!2sid" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">Jl. Sumatera Gg. 4 34, Sapuro Kebulen, Kec. Pekalongan Bar., Kota Pekalongan, Jawa Tengah 51112</li>
+                            <li class="list-group-item">+62 8973513060</li>
+                            <li class="list-group-item">09:00 - 21:00 WIB</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <br/>
+                    <br/>
+                    <br/>
+                    <h1 class="text-center">Identitas Usaha</h1>
+                    <div class="card bg-primary" style="width: 100%;">
+                       <div class="card-body text-white">
+                            <h5>Toko Laptop A</h5>
+                            <p>
+                                Deskirpsi: <br/>
+                                Melayani penjualan laptop baru dan bekas, servis laptop, serta penjualan aksesoris komputer. <br/>
+                                Lokasi: <br/>
+                                Jl Merdeka Gg.05 Pekalongan Barat, Kota Pekalongan 5112
+                            </p>
+                            <h5>Toko Laptop B</h5>
+                            <p>
+                                Deskirpsi: <br/>
+                                Toko yang menjual berbagai macam laptop dan komputer berkualitas<br/>
+                                Lokasi: <br/>
+                                Jl Merdeka Gg.05 Pekalongan Timur, Kota Pekalongan 5112
+                            </p>
+
+                            <h5>Toko Laptop C</h5>
+                            <p>
+                                Deskripsi: <br/>
+                                Lokasi: <br/>
+                                Toko yang menjual berbagai macam laptop dan macbook yg terbaru dan kekinian <br/>
+                                Jl Merdeka Gg.05 Pekalongan Selatan, Kota Pekalongan 5112
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Content 4 end -->
+
+    <!-- Content 5 start -->
+    <section id="Pesan" class="Pesan">
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <br/>
+                    <br/>
+                    <br/>
+                    <h1>Pesan</h1>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <form>
+                        <div class="form-group">
+                            <label for="nama">Nama</label>
+                            <input type="nama" class="form-control" id="nama">
+                        </div>
+                        <div class="form-group">
+                            <label for="telp">Telp</label>
+                            <input type="telp" class="form-control" id="telp">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" class="form-control" id="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" class="form-control" id="password">
+                        </div>
+                        <div class="form-group">
+                            <label for="pesan">Pesan</label>
+                            <input type="pesan" class="form-control" id="pesan">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                        <button type="reset" class="btn btn-primary">Reset</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Content 5 end -->
+    
+    <!-- Content 6 start -->
+    <section id="Video" class="Video">
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <br/>
+                    <br/>
+                    <br/>
+                    <h1>Video</h1>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 p-2">
+                    <div class="card bg-secondary">
+                        <div class="card-body">
+                            <iframe width="100%" height="250px" src="https://www.youtube.com/embed/2CRPp7DY_QA?si=FAYsDi5HgeFFY_Hv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>     
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 p-2">
+                    <div class="card bg-secondary">
+                        <div class="card-body">
+                            <iframe width="100%" height="250px" src="https://www.youtube.com/embed/yu-QQOyDRJc?si=9JPkX3BwN2dV1oNv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 p-2">
+                    <div class="card bg-secondary">
+                        <div class="card-body">
+                            <iframe width="100%" height="250px" src="https://www.youtube.com/embed/7wh13Jd34-M?si=iGZ8kxo7yekVyBQ2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Content 6 end -->
+
+    <!-- Footer web start -->
+    <section id="Footer" class="Footer mt-5 bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col text-center pt-3 text-white">
+                    <p>
+                        Muhammad Naufal Adib <br/>
+                        Copyright &copy; 2026 All Right Reserved
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer web start -->
+    
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>
+</body>
+</html>
